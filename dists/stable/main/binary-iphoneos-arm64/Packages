@@ -547,6 +547,21 @@ Author: 怂皮花蛋
 Name: 怪兽删除器 (微信)
 Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.monsterdeleterwx.png
 
+Package: com.local.notifbg
+Version: 3.4.8
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Filename: debs/com.local.notifbg_3.4.8_iphoneos-arm64.deb
+Size: 104012
+MD5sum: 647086305f1d4e32d9b0f5b6da0c9c59
+SHA1: f1ad163d8f20717b7982f649132c97bccedacd71
+SHA256: 4c6ab0b208187a90d0df1a9c403655bc3606828bf911d5d806ad004387dff934
+Section: Tweaks
+Description: 为通知卡片、锁屏播放器与自定义图片/视频背景
+Author: 怂皮花蛋
+Name: 怂皮花蛋的通知背景
+Icon: https://zhabuloyo-cyber.github.io/sp/icons/com.local.notifbg.png
+
 Package: com.local.reachvideo
 Version: 4.14
 Architecture: iphoneos-arm64
